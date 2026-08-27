@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+.claude/
+.omc/
+HANDOVER.md
+claude_relay/debug/*
+!claude_relay/debug/.gitkeep
+claude_proxy/debug/*
